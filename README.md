@@ -1,9 +1,9 @@
 
-# OptiVideo Pro - Elite Video Transcoding Pipeline ⚡️
+# OptiVideo Pro - Elite Video Transcoding Pipeline 
 
 OptiVideo Pro is a high-performance, true client-side video transcoding and compression engine built with React, Vite, and FFmpeg WebAssembly. Designed with a sleek, minimalist "Vercel Dark" aesthetic, it empowers developers and users to batch-process heavy video files entirely within the browser—ensuring maximum privacy, zero server costs, and blazing-fast local processing.
 
-## ✨ Features
+## Features
 
 - **100% Client-Side Processing (WASM):** Your files never leave your device. All encoding and decoding happen locally in your browser using FFmpeg compiled to WebAssembly.
 - **Batch Processing:** Drag, drop, and queue multiple video files for sequential processing.
@@ -18,7 +18,7 @@ OptiVideo Pro is a high-performance, true client-side video transcoding and comp
 - **Resolution & FPS Control:** Scale dimensions (1080p, 720p, 480p) and adjust framerates on the fly.
 - **Elite Dark Mode UI:** A distraction-free, developer-centric interface with real-time FFmpeg terminal logs.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Framework:** [React 18](https://react.dev/) + [Vite](https://vitejs.dev/)
 - **Core Engine:** [FFmpeg.wasm](https://ffmpegwasm.netlify.app/) (`@ffmpeg/ffmpeg`)
@@ -26,7 +26,7 @@ OptiVideo Pro is a high-performance, true client-side video transcoding and comp
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/)
 - **Icons:** [Lucide React](https://lucide.dev/)
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these instructions to get a copy of the project up and running on your local machine.
 
@@ -58,7 +58,7 @@ npm install
 
 *(Note: Ensure you have `lucide-react`, `@ffmpeg/ffmpeg`, `@ffmpeg/util`, and `jszip` installed).*
 
-4. **⚠️ CRITICAL STEP: Setup FFmpeg Core Files**
+4. ** CRITICAL STEP: Setup FFmpeg Core Files**
 To bypass Webpack/Vite CORS and Bundler issues, you must manually download the FFmpeg UMD core files and place them in the `public/` folder.
 * Download [ffmpeg-core.js](https://www.google.com/search?q=https://unpkg.com/%40ffmpeg/core%400.12.6/dist/umd/ffmpeg-core.js)
 * Download [ffmpeg-core.wasm](https://www.google.com/search?q=https://unpkg.com/%40ffmpeg/core%400.12.6/dist/umd/ffmpeg-core.wasm)
@@ -75,7 +75,7 @@ npm run dev
 
 6. Open your browser and visit `http://localhost:5173` (or `3000`) to view the application.
 
-## 💡 Usage
+## Usage
 
 1. **Upload:** Drag and drop your video files (recommended < 100MB per file for browser stability) into the drop zone.
 2. **Select & Configure:** Click on any video in the queue (left panel) to open its Transcoder Setup (right panel).
@@ -83,13 +83,13 @@ npm run dev
 4. **Deploy:** Click **"Mulai Kompresi"** to start the FFmpeg pipeline. You can monitor the real-time process in the Terminal Log UI.
 5. **Download:** Once the batch processing is complete, download your optimized assets in a single `.ZIP` file.
 
-## 📝 License
+## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 
-## ☕ Support Developer
+## Support Developer
 
 If you find this project helpful, consider supporting the developer:
 
